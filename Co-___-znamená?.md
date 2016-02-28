@@ -5,7 +5,7 @@
 * [preload.js](#preloadjs-)
 * [gumpl_level.js](#gumpl_leveljs-)
 
-###index.html <a id="index"></a>
+###index.html
 * načtení všech externích javascriptových bloků
 * načtení vlastního fontu
 * redirect na https verzi stránky
@@ -44,7 +44,7 @@
 </html>
 ```
 
-###main.js <a id="main"></a>
+###main.js
 * vytvoření objektu hry (rozlišení, metoda renderování, umístění hry v DOM, antialiasing)
 * zaregistrování jednotlivých stádií hry
 ```JavaScript
@@ -58,7 +58,7 @@ GumpleRush.game.state.add("Gympl", GumpleRush.Gympl);
 
 GumpleRush.game.state.start("Boot");
 ```
-###boot.js <a id="boot"></a>
+###boot.js
 * načtení fyzikálního enginu
 * nastavení způsobu vykreslování
 ```JavaScript
@@ -89,7 +89,7 @@ GumpleRush.Boot.prototype = {
 };
 ```
 
-###preload.js <a id="preload"></a>
+###preload.js
 * zobrazení načítací obrazovky
 * načtení obrazových a zvukových prvků hry
 * může obsahovat načítací pruh
@@ -122,7 +122,7 @@ GumpleRush.Preload.prototype = {
 };
 ```
 
-###gumpl_level.js <a id="gumpl_level"></a>
+###gumpl_level.js
 * vlastní hratelný level Gymnázia
 * načtení dlaždicové mapy
 * nastavení kolize pro specifické dlaždice
