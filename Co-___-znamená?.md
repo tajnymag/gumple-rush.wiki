@@ -1,3 +1,10 @@
+#Obsah
+* [index.html](#index)
+* [main.js](#main)
+* [boot.js](#boot)
+* [preload.js](#preload)
+* [gumpl_level.js](#gumpl_level)
+
 ###index.html <a id="index"></a>
 * načtení všech externích javascriptových bloků
 * načtení vlastního fontu
@@ -50,6 +57,36 @@ GumpleRush.game.state.add("Menu", GumpleRush.Menu);
 GumpleRush.game.state.add("Gympl", GumpleRush.Gympl);
 
 GumpleRush.game.state.start("Boot");
+```
+###boot.js <a id="boot"></a>
+* načtení fyzikálního enginu
+* nastavení způsobu vykreslování
+```JavaScript
+var GumpleRush = GumpleRush || {};
+
+GumpleRush.Boot = function() {};
+
+GumpleRush.Boot.prototype = {
+
+  preload: function() {
+  },
+  create: function() {
+    //barva pozadí
+    this.game.stage.backgroundColor = "#14e4eb";
+    //zarovnání
+    this.scale.scaleMode = Phaser.ScaleManager.SHOW_ALL;
+    this.scale.fullScreenScaleMode = Phaser.ScaleManager.SHOW_ALL;
+
+    this.scale.pageAlignHorizontally = true;
+    this.scale.pageAlignVertically = true;
+    //this.scale.setScreenSize(true);
+
+    //fyzikální engine
+    this.game.physics.startSystem(Phaser.Physics.ARCADE);
+    //spuštění stateu Preload
+    this.state.start("Preload");
+  }
+};
 ```
 
 ###preload.js <a id="preload"></a>
