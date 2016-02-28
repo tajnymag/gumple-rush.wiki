@@ -1,1 +1,1 @@
-Welcome to the gumple-rush wiki!
+Vítejte na Gümple Rush Wiki!
