@@ -2,7 +2,8 @@
 * načtení všech externích javascriptových bloků
 * načtení vlastního fontu
 * redirect na https verzi stránky
-'''html
+
+```HTML
 <!DOCTYPE html>
 
 <html>
@@ -35,4 +36,4 @@
     <script src="js/ostatni.js"></script>
   </body>
 </html>
-'''
+```
