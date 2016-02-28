@@ -1,9 +1,9 @@
 #Obsah
-* [index.html](#index)
-* [main.js](#main)
-* [boot.js](#boot)
-* [preload.js](#preload)
-* [gumpl_level.js](#gumpl_level)
+* [index.html](#indexhtml-)
+* [main.js](#mainjs-)
+* [boot.js](#bootjs-)
+* [preload.js](#preloadjs-)
+* [gumpl_level.js](#gumpl_leveljs-)
 
 ###index.html <a id="index"></a>
 * načtení všech externích javascriptových bloků
